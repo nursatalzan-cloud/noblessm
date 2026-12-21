@@ -1,5 +1,4 @@
 # Appendix B. Individual Contribution Statement and AI Usage Declaration
-
 ## B.1. Individual Contribution
 
 This assignment was completed individually by Nurshat Alzhan.
